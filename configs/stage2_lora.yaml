@@ -1,0 +1,16 @@
+train_json: data/train3_split_crop.json
+val_json: data/val3_split_crop.json
+base_dir: .
+model_path: /home/models/Qwen2.5-VL-7B-Instruct
+lora_path: outputs/qwen_vl_meter_lora
+output_dir: outputs/qwen_vl_meter_lora_stage2
+epochs: 3
+train_batch_size: 1
+eval_batch_size: 1
+grad_accum: 8
+learning_rate: 0.000002
+warmup_steps: 20
+save_steps: 200
+eval_steps: 200
+dtype: bf16
+seed: 42

@@ -4,11 +4,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：14℃；湿度：0%"
+        "content": "温度：0℃；湿度：48%"
       }
     ]
   },
@@ -17,11 +17,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：20℃；湿度：42%"
+        "content": "温度：29℃；湿度：82%"
       }
     ]
   },
@@ -30,11 +30,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：26%"
+        "content": "温度：17℃；湿度：58%"
       }
     ]
   },
@@ -43,11 +43,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：27℃；湿度：58%"
+        "content": "温度：27℃；湿度：40%"
       }
     ]
   },
@@ -56,11 +56,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：36℃；湿度：48%"
+        "content": "温度：6℃；湿度：12%"
       }
     ]
   },
@@ -69,11 +69,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：27℃；湿度：58%"
+        "content": "温度：27℃；湿度：40%"
       }
     ]
   },
@@ -82,11 +82,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：27℃；湿度：12%"
+        "content": "温度：6℃；湿度：68%"
       }
     ]
   },
@@ -95,11 +95,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：10℃；湿度：20%"
+        "content": "温度：5℃；湿度：48%"
       }
     ]
   },
@@ -108,11 +108,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：31℃；湿度：60%"
+        "content": "温度：33℃；湿度：28%"
       }
     ]
   },
@@ -121,11 +121,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：14℃；湿度：0%"
+        "content": "温度：0℃；湿度：48%"
       }
     ]
   },
@@ -134,11 +134,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：12℃；湿度：62%"
+        "content": "温度：23℃；湿度：28%"
       }
     ]
   },
@@ -147,11 +147,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：20℃；湿度：42%"
+        "content": "温度：29℃；湿度：82%"
       }
     ]
   },
@@ -160,11 +160,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：20℃；湿度：42%"
+        "content": "温度：29℃；湿度：82%"
       }
     ]
   },
@@ -173,11 +173,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：21℃；湿度：18%"
+        "content": "温度：10℃；湿度：14%"
       }
     ]
   },
@@ -186,11 +186,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：2℃；湿度：56%"
+        "content": "温度：38℃；湿度：54%"
       }
     ]
   },
@@ -199,11 +199,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：12℃；湿度：62%"
+        "content": "温度：23℃；湿度：28%"
       }
     ]
   },
@@ -212,11 +212,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：13℃；湿度：66%"
+        "content": "温度：12℃；湿度：60%"
       }
     ]
   },
@@ -225,11 +225,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：13℃；湿度：66%"
+        "content": "温度：12℃；湿度：60%"
       }
     ]
   },
@@ -238,11 +238,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：16℃；湿度：12%"
+        "content": "温度：15℃；湿度：24%"
       }
     ]
   },
@@ -251,11 +251,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：32℃；湿度：26%"
+        "content": "温度：14℃；湿度：34%"
       }
     ]
   },
@@ -264,11 +264,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：6%"
+        "content": "温度：20℃；湿度：12%"
       }
     ]
   },
@@ -277,11 +277,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：32℃；湿度：26%"
+        "content": "温度：14℃；湿度：34%"
       }
     ]
   },
@@ -290,11 +290,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：27℃；湿度：12%"
+        "content": "温度：6℃；湿度：68%"
       }
     ]
   },
@@ -303,11 +303,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：31℃；湿度：60%"
+        "content": "温度：33℃；湿度：28%"
       }
     ]
   },
@@ -316,11 +316,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：36℃；湿度：48%"
+        "content": "温度：6℃；湿度：12%"
       }
     ]
   },
@@ -329,11 +329,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：31℃；湿度：60%"
+        "content": "温度：33℃；湿度：28%"
       }
     ]
   },
@@ -342,11 +342,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：11℃；湿度：18%"
+        "content": "温度：18℃；湿度：56%"
       }
     ]
   },
@@ -355,11 +355,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：10℃；湿度：20%"
+        "content": "温度：5℃；湿度：48%"
       }
     ]
   },
@@ -368,11 +368,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：14℃；湿度：0%"
+        "content": "温度：0℃；湿度：48%"
       }
     ]
   },
@@ -381,11 +381,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：27℃；湿度：58%"
+        "content": "温度：27℃；湿度：40%"
       }
     ]
   },
@@ -394,11 +394,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：21℃；湿度：18%"
+        "content": "温度：10℃；湿度：14%"
       }
     ]
   },
@@ -407,11 +407,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：74%"
+        "content": "温度：33℃；湿度：6%"
       }
     ]
   },
@@ -420,11 +420,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：20℃；湿度：42%"
+        "content": "温度：29℃；湿度：82%"
       }
     ]
   },
@@ -433,11 +433,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：35℃；湿度：28%"
+        "content": "温度：9℃；湿度：36%"
       }
     ]
   },
@@ -446,11 +446,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：21℃；湿度：18%"
+        "content": "温度：10℃；湿度：14%"
       }
     ]
   },
@@ -459,11 +459,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：6%"
+        "content": "温度：20℃；湿度：12%"
       }
     ]
   },
@@ -472,11 +472,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：2℃；湿度：10%"
+        "content": "温度：35℃；湿度：82%"
       }
     ]
   },
@@ -485,11 +485,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：31℃；湿度：60%"
+        "content": "温度：33℃；湿度：28%"
       }
     ]
   },
@@ -498,11 +498,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：16℃；湿度：12%"
+        "content": "温度：15℃；湿度：24%"
       }
     ]
   },
@@ -511,11 +511,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：20℃；湿度：42%"
+        "content": "温度：29℃；湿度：82%"
       }
     ]
   },
@@ -524,11 +524,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：20℃；湿度：42%"
+        "content": "温度：29℃；湿度：82%"
       }
     ]
   },
@@ -537,11 +537,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：13℃；湿度：66%"
+        "content": "温度：12℃；湿度：60%"
       }
     ]
   },
@@ -550,11 +550,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：26%"
+        "content": "温度：17℃；湿度：58%"
       }
     ]
   },
@@ -563,11 +563,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：2℃；湿度：56%"
+        "content": "温度：38℃；湿度：54%"
       }
     ]
   },
@@ -576,11 +576,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：6%"
+        "content": "温度：20℃；湿度：12%"
       }
     ]
   },
@@ -589,11 +589,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：26%"
+        "content": "温度：17℃；湿度：58%"
       }
     ]
   },
@@ -602,11 +602,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：14℃；湿度：0%"
+        "content": "温度：0℃；湿度：48%"
       }
     ]
   },
@@ -615,11 +615,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：11℃；湿度：18%"
+        "content": "温度：18℃；湿度：56%"
       }
     ]
   },
@@ -628,11 +628,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：30℃；湿度：38%"
+        "content": "温度：17℃；湿度：26%"
       }
     ]
   },
@@ -641,11 +641,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：32℃；湿度：26%"
+        "content": "温度：14℃；湿度：34%"
       }
     ]
   },
@@ -654,11 +654,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：74%"
+        "content": "温度：33℃；湿度：6%"
       }
     ]
   },
@@ -667,11 +667,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：31℃；湿度：60%"
+        "content": "温度：33℃；湿度：28%"
       }
     ]
   },
@@ -680,11 +680,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：21℃；湿度：18%"
+        "content": "温度：10℃；湿度：14%"
       }
     ]
   },
@@ -693,11 +693,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：35℃；湿度：28%"
+        "content": "温度：9℃；湿度：36%"
       }
     ]
   },
@@ -706,11 +706,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：74%"
+        "content": "温度：33℃；湿度：6%"
       }
     ]
   },
@@ -719,11 +719,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：12℃；湿度：62%"
+        "content": "温度：23℃；湿度：28%"
       }
     ]
   },
@@ -732,11 +732,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：36℃；湿度：48%"
+        "content": "温度：6℃；湿度：12%"
       }
     ]
   },
@@ -745,11 +745,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：14℃；湿度：0%"
+        "content": "温度：0℃；湿度：48%"
       }
     ]
   },
@@ -758,11 +758,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：74%"
+        "content": "温度：33℃；湿度：6%"
       }
     ]
   },
@@ -771,11 +771,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：16℃；湿度：12%"
+        "content": "温度：15℃；湿度：24%"
       }
     ]
   },
@@ -784,11 +784,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：13℃；湿度：66%"
+        "content": "温度：12℃；湿度：60%"
       }
     ]
   },
@@ -797,11 +797,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：11℃；湿度：18%"
+        "content": "温度：18℃；湿度：56%"
       }
     ]
   },
@@ -810,11 +810,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：74%"
+        "content": "温度：33℃；湿度：6%"
       }
     ]
   },
@@ -823,11 +823,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：6%"
+        "content": "温度：20℃；湿度：12%"
       }
     ]
   },
@@ -836,11 +836,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：36℃；湿度：48%"
+        "content": "温度：6℃；湿度：12%"
       }
     ]
   },
@@ -849,11 +849,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：20℃；湿度：42%"
+        "content": "温度：29℃；湿度：82%"
       }
     ]
   },
@@ -862,11 +862,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：6%"
+        "content": "温度：20℃；湿度：12%"
       }
     ]
   },
@@ -875,11 +875,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：20℃；湿度：42%"
+        "content": "温度：29℃；湿度：82%"
       }
     ]
   },
@@ -888,11 +888,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：27℃；湿度：12%"
+        "content": "温度：6℃；湿度：68%"
       }
     ]
   },
@@ -901,11 +901,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：31℃；湿度：60%"
+        "content": "温度：33℃；湿度：28%"
       }
     ]
   },
@@ -914,11 +914,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：27℃；湿度：12%"
+        "content": "温度：6℃；湿度：68%"
       }
     ]
   },
@@ -927,11 +927,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：36℃；湿度：48%"
+        "content": "温度：6℃；湿度：12%"
       }
     ]
   },
@@ -940,11 +940,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：32℃；湿度：26%"
+        "content": "温度：14℃；湿度：34%"
       }
     ]
   },
@@ -953,11 +953,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：30℃；湿度：38%"
+        "content": "温度：17℃；湿度：26%"
       }
     ]
   },
@@ -966,11 +966,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：35℃；湿度：28%"
+        "content": "温度：9℃；湿度：36%"
       }
     ]
   },
@@ -979,11 +979,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：27℃；湿度：12%"
+        "content": "温度：6℃；湿度：68%"
       }
     ]
   },
@@ -992,11 +992,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：2℃；湿度：10%"
+        "content": "温度：35℃；湿度：82%"
       }
     ]
   },
@@ -1005,11 +1005,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：2℃；湿度：56%"
+        "content": "温度：38℃；湿度：54%"
       }
     ]
   },
@@ -1018,11 +1018,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：2℃；湿度：56%"
+        "content": "温度：38℃；湿度：54%"
       }
     ]
   },
@@ -1031,11 +1031,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：6%"
+        "content": "温度：20℃；湿度：12%"
       }
     ]
   },
@@ -1044,11 +1044,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：26%"
+        "content": "温度：17℃；湿度：58%"
       }
     ]
   },
@@ -1057,11 +1057,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：21℃；湿度：18%"
+        "content": "温度：10℃；湿度：14%"
       }
     ]
   },
@@ -1070,11 +1070,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：27℃；湿度：12%"
+        "content": "温度：6℃；湿度：68%"
       }
     ]
   },
@@ -1083,11 +1083,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：11℃；湿度：18%"
+        "content": "温度：18℃；湿度：56%"
       }
     ]
   },
@@ -1096,11 +1096,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：16℃；湿度：12%"
+        "content": "温度：15℃；湿度：24%"
       }
     ]
   },
@@ -1109,11 +1109,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：20℃；湿度：42%"
+        "content": "温度：29℃；湿度：82%"
       }
     ]
   },
@@ -1122,11 +1122,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：30℃；湿度：38%"
+        "content": "温度：17℃；湿度：26%"
       }
     ]
   },
@@ -1135,11 +1135,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：6%"
+        "content": "温度：20℃；湿度：12%"
       }
     ]
   },
@@ -1148,11 +1148,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：27℃；湿度：12%"
+        "content": "温度：6℃；湿度：68%"
       }
     ]
   },
@@ -1161,11 +1161,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：31℃；湿度：60%"
+        "content": "温度：33℃；湿度：28%"
       }
     ]
   },
@@ -1174,11 +1174,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：30℃；湿度：38%"
+        "content": "温度：17℃；湿度：26%"
       }
     ]
   },
@@ -1187,11 +1187,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：30℃；湿度：38%"
+        "content": "温度：17℃；湿度：26%"
       }
     ]
   },
@@ -1200,11 +1200,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：35℃；湿度：28%"
+        "content": "温度：9℃；湿度：36%"
       }
     ]
   },
@@ -1213,11 +1213,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：13℃；湿度：66%"
+        "content": "温度：12℃；湿度：60%"
       }
     ]
   },
@@ -1226,11 +1226,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：10℃；湿度：20%"
+        "content": "温度：5℃；湿度：48%"
       }
     ]
   },
@@ -1239,11 +1239,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：2℃；湿度：10%"
+        "content": "温度：35℃；湿度：82%"
       }
     ]
   },
@@ -1252,11 +1252,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：32℃；湿度：26%"
+        "content": "温度：14℃；湿度：34%"
       }
     ]
   },
@@ -1265,11 +1265,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：26%"
+        "content": "温度：17℃；湿度：58%"
       }
     ]
   },
@@ -1278,11 +1278,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：35℃；湿度：28%"
+        "content": "温度：9℃；湿度：36%"
       }
     ]
   },
@@ -1291,11 +1291,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：27℃；湿度：12%"
+        "content": "温度：6℃；湿度：68%"
       }
     ]
   },
@@ -1304,11 +1304,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：31℃；湿度：60%"
+        "content": "温度：33℃；湿度：28%"
       }
     ]
   },
@@ -1317,11 +1317,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：2℃；湿度：10%"
+        "content": "温度：35℃；湿度：82%"
       }
     ]
   },
@@ -1330,11 +1330,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：14℃；湿度：0%"
+        "content": "温度：0℃；湿度：48%"
       }
     ]
   },
@@ -1343,11 +1343,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：31℃；湿度：60%"
+        "content": "温度：33℃；湿度：28%"
       }
     ]
   },
@@ -1356,11 +1356,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：11℃；湿度：18%"
+        "content": "温度：18℃；湿度：56%"
       }
     ]
   },
@@ -1369,11 +1369,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：36℃；湿度：48%"
+        "content": "温度：6℃；湿度：12%"
       }
     ]
   },
@@ -1382,11 +1382,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：12℃；湿度：62%"
+        "content": "温度：23℃；湿度：28%"
       }
     ]
   },
@@ -1395,11 +1395,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：16℃；湿度：12%"
+        "content": "温度：15℃；湿度：24%"
       }
     ]
   },
@@ -1408,11 +1408,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：26%"
+        "content": "温度：17℃；湿度：58%"
       }
     ]
   },
@@ -1421,11 +1421,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：35℃；湿度：28%"
+        "content": "温度：9℃；湿度：36%"
       }
     ]
   },
@@ -1434,11 +1434,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：27℃；湿度：58%"
+        "content": "温度：27℃；湿度：40%"
       }
     ]
   },
@@ -1447,11 +1447,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：16℃；湿度：12%"
+        "content": "温度：15℃；湿度：24%"
       }
     ]
   },
@@ -1460,11 +1460,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：6%"
+        "content": "温度：20℃；湿度：12%"
       }
     ]
   },
@@ -1473,11 +1473,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：27℃；湿度：12%"
+        "content": "温度：6℃；湿度：68%"
       }
     ]
   },
@@ -1486,11 +1486,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：11℃；湿度：18%"
+        "content": "温度：18℃；湿度：56%"
       }
     ]
   },
@@ -1499,11 +1499,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：26%"
+        "content": "温度：17℃；湿度：58%"
       }
     ]
   },
@@ -1512,11 +1512,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：31℃；湿度：60%"
+        "content": "温度：33℃；湿度：28%"
       }
     ]
   },
@@ -1525,11 +1525,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：10℃；湿度：20%"
+        "content": "温度：5℃；湿度：48%"
       }
     ]
   },
@@ -1538,11 +1538,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：31℃；湿度：60%"
+        "content": "温度：33℃；湿度：28%"
       }
     ]
   },
@@ -1551,11 +1551,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：16℃；湿度：12%"
+        "content": "温度：15℃；湿度：24%"
       }
     ]
   },
@@ -1564,11 +1564,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：2℃；湿度：56%"
+        "content": "温度：38℃；湿度：54%"
       }
     ]
   },
@@ -1577,11 +1577,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：6%"
+        "content": "温度：20℃；湿度：12%"
       }
     ]
   },
@@ -1590,11 +1590,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：14℃；湿度：0%"
+        "content": "温度：0℃；湿度：48%"
       }
     ]
   },
@@ -1603,11 +1603,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：26%"
+        "content": "温度：17℃；湿度：58%"
       }
     ]
   },
@@ -1616,11 +1616,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：36℃；湿度：48%"
+        "content": "温度：6℃；湿度：12%"
       }
     ]
   },
@@ -1629,11 +1629,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：12℃；湿度：62%"
+        "content": "温度：23℃；湿度：28%"
       }
     ]
   },
@@ -1642,11 +1642,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：32℃；湿度：26%"
+        "content": "温度：14℃；湿度：34%"
       }
     ]
   },
@@ -1655,11 +1655,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：13℃；湿度：66%"
+        "content": "温度：12℃；湿度：60%"
       }
     ]
   },
@@ -1668,11 +1668,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：27℃；湿度：58%"
+        "content": "温度：27℃；湿度：40%"
       }
     ]
   },
@@ -1681,11 +1681,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：32℃；湿度：26%"
+        "content": "温度：14℃；湿度：34%"
       }
     ]
   },
@@ -1694,11 +1694,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：32℃；湿度：26%"
+        "content": "温度：14℃；湿度：34%"
       }
     ]
   },
@@ -1707,11 +1707,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：35℃；湿度：28%"
+        "content": "温度：9℃；湿度：36%"
       }
     ]
   },
@@ -1720,11 +1720,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：10℃；湿度：20%"
+        "content": "温度：5℃；湿度：48%"
       }
     ]
   },
@@ -1733,11 +1733,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：10℃；湿度：20%"
+        "content": "温度：5℃；湿度：48%"
       }
     ]
   },
@@ -1746,11 +1746,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：35℃；湿度：28%"
+        "content": "温度：9℃；湿度：36%"
       }
     ]
   },
@@ -1759,11 +1759,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：36℃；湿度：48%"
+        "content": "温度：6℃；湿度：12%"
       }
     ]
   },
@@ -1772,11 +1772,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：36℃；湿度：48%"
+        "content": "温度：6℃；湿度：12%"
       }
     ]
   },
@@ -1785,11 +1785,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：74%"
+        "content": "温度：33℃；湿度：6%"
       }
     ]
   },
@@ -1798,11 +1798,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：8℃；湿度：6%"
+        "content": "温度：20℃；湿度：12%"
       }
     ]
   },
@@ -1811,11 +1811,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：14℃；湿度：0%"
+        "content": "温度：0℃；湿度：48%"
       }
     ]
   },
@@ -1824,11 +1824,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：2℃；湿度：10%"
+        "content": "温度：35℃；湿度：82%"
       }
     ]
   },
@@ -1837,11 +1837,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：13℃；湿度：66%"
+        "content": "温度：12℃；湿度：60%"
       }
     ]
   },
@@ -1850,11 +1850,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：31℃；湿度：60%"
+        "content": "温度：33℃；湿度：28%"
       }
     ]
   },
@@ -1863,11 +1863,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：30℃；湿度：38%"
+        "content": "温度：17℃；湿度：26%"
       }
     ]
   },
@@ -1876,11 +1876,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：27℃；湿度：58%"
+        "content": "温度：27℃；湿度：40%"
       }
     ]
   },
@@ -1889,11 +1889,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：13℃；湿度：66%"
+        "content": "温度：12℃；湿度：60%"
       }
     ]
   },
@@ -1902,11 +1902,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：11℃；湿度：18%"
+        "content": "温度：18℃；湿度：56%"
       }
     ]
   },
@@ -1915,11 +1915,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：27℃；湿度：58%"
+        "content": "温度：27℃；湿度：40%"
       }
     ]
   },
@@ -1928,11 +1928,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：31℃；湿度：60%"
+        "content": "温度：33℃；湿度：28%"
       }
     ]
   },
@@ -1941,11 +1941,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：2℃；湿度：10%"
+        "content": "温度：35℃；湿度：82%"
       }
     ]
   },
@@ -1954,11 +1954,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：27℃；湿度：58%"
+        "content": "温度：27℃；湿度：40%"
       }
     ]
   },
@@ -1967,11 +1967,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：12℃；湿度：62%"
+        "content": "温度：23℃；湿度：28%"
       }
     ]
   },
@@ -1980,11 +1980,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：27℃；湿度：12%"
+        "content": "温度：6℃；湿度：68%"
       }
     ]
   },
@@ -1993,11 +1993,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：2℃；湿度：10%"
+        "content": "温度：35℃；湿度：82%"
       }
     ]
   },
@@ -2006,11 +2006,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：2℃；湿度：56%"
+        "content": "温度：38℃；湿度：54%"
       }
     ]
   },
@@ -2019,11 +2019,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：21℃；湿度：18%"
+        "content": "温度：10℃；湿度：14%"
       }
     ]
   },
@@ -2032,11 +2032,11 @@
     "messages": [
       {
         "role": "user",
-        "content": "<image>\n读取该机械温湿度计的数值"
+        "content": "<image>\n读取图像中机械温湿度计的温度和湿度。\n只输出：温度：xx℃；湿度：yy%\n温度范围为 0-40，湿度范围为 0-90。"
       },
       {
         "role": "assistant",
-        "content": "温度：36℃；湿度：48%"
+        "content": "温度：6℃；湿度：12%"
       }
     ]
   }

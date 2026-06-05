@@ -1,38 +1,37 @@
-import json
+from __future__ import annotations
+
+import argparse
 import random
+from pathlib import Path
+import sys
 
-# =================================================
-# 配置
-# =================================================
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / "src"))
 
-INPUT_JSON = "/home/vlm_meter_project/data/train2_split_crop.json"
-OUTPUT_JSON = "/home/vlm_meter_project/data/sampled.json"
+from vlm_meter.data import load_records, save_records
 
-SAMPLE_NUM = 500   # 随机采样数量
 
-# =================================================
-# 读取
-# =================================================
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Randomly sample a dataset JSON.")
+    parser.add_argument("--input-json", default="data/train2_split_crop.json")
+    parser.add_argument("--output-json", default="data/sampled.json")
+    parser.add_argument("--num", type=int, default=500)
+    parser.add_argument("--seed", type=int, default=42)
+    return parser.parse_args()
 
-with open(INPUT_JSON, "r", encoding="utf-8") as f:
-    data = json.load(f)
 
-print("total:", len(data))
+def main() -> int:
+    args = parse_args()
+    data = load_records(args.input_json)
+    rng = random.Random(args.seed)
+    sample_num = min(args.num, len(data))
+    sampled = rng.sample(data, sample_num)
+    save_records(sampled, args.output_json)
+    print("total:", len(data))
+    print("sampled:", len(sampled))
+    print("saved to:", args.output_json)
+    return 0
 
-# =================================================
-# 随机采样
-# =================================================
 
-sample_num = min(SAMPLE_NUM, len(data))
-
-sampled_data = random.sample(data, sample_num)
-
-# =================================================
-# 保存
-# =================================================
-
-with open(OUTPUT_JSON, "w", encoding="utf-8") as f:
-    json.dump(sampled_data, f, ensure_ascii=False, indent=2)
-
-print("sampled:", len(sampled_data))
-print("saved to:", OUTPUT_JSON)
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,57 +1,36 @@
-import json
-import os
+from __future__ import annotations
+
+import argparse
+from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / "src"))
+
+from vlm_meter.data import load_records, save_records
 
 
-# =====================================================
-# 路径
-# =====================================================
-
-TRAIN_JSON = "/home/vlm_meter_project/data/trains3.json"
-#VAL_JSON = "/home/vlm_meter_project/data/val2_split.json"
-
-
-# =====================================================
-# 修改函数
-# =====================================================
-
-def update_json(json_path):
-
-    with open(json_path, "r", encoding="utf-8") as f:
-        data = json.load(f)
-
-    new_data = []
-
-    for item in data:
-
-        old_path = item["image"]
-
-        # frames → frames_crop
-        new_path = old_path.replace("frames3/", "frames3_crop/")
-
-        item["image"] = new_path
-
-        new_data.append(item)
-
-    # 保存
-    save_path = json_path.replace(".json", "_crop.json")
-
-    with open(save_path, "w", encoding="utf-8") as f:
-        json.dump(
-            new_data,
-            f,
-            ensure_ascii=False,
-            indent=2
-        )
-
-    print("saved:", save_path)
-    print("samples:", len(new_data))
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Replace image path prefixes in a dataset JSON.")
+    parser.add_argument("--input-json", default="data/trains3.json")
+    parser.add_argument("--output-json", default="")
+    parser.add_argument("--old", default="frames3/")
+    parser.add_argument("--new", default="frames3_crop/")
+    return parser.parse_args()
 
 
-# =====================================================
-# 执行
-# =====================================================
+def main() -> int:
+    args = parse_args()
+    data = load_records(args.input_json)
+    for record in data:
+        record["image"] = str(record["image"]).replace(args.old, args.new)
 
-update_json(TRAIN_JSON)
-#update_json(VAL_JSON)
+    output_json = args.output_json or str(Path(args.input_json).with_name(Path(args.input_json).stem + "_crop.json"))
+    save_records(data, output_json)
+    print("saved:", output_json)
+    print("samples:", len(data))
+    return 0
 
-print("done")
+
+if __name__ == "__main__":
+    raise SystemExit(main())

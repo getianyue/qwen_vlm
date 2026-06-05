@@ -1,165 +1,57 @@
-import cv2
-import os
-import numpy as np
+from __future__ import annotations
+
+import argparse
+from pathlib import Path
 import random
+import sys
 
-INPUT_DIR = "/home/vlm_meter_project/frames2_crop"
-OUTPUT_DIR = "/home/vlm_meter_project/frames2_enhanced"
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / "src"))
 
-os.makedirs(OUTPUT_DIR, exist_ok=True)
+import cv2
+import numpy as np
 
-count = 0
+from vlm_meter.augment import enhance_meter_image
 
-for root, dirs, files in os.walk(INPUT_DIR):
 
-    for file in files:
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Generate controlled meter image augmentations.")
+    parser.add_argument("--input-dir", default="frames2_crop")
+    parser.add_argument("--output-dir", default="frames2_enhanced")
+    parser.add_argument("--image-ext", default=".png")
+    parser.add_argument("--strength", choices=["light", "medium", "heavy"], default="medium")
+    parser.add_argument("--output-size", type=int, default=672)
+    parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--limit", type=int, default=0)
+    return parser.parse_args()
 
-        if not file.endswith(".png"):
+
+def main() -> int:
+    args = parse_args()
+    rng = random.Random(args.seed)
+    np.random.seed(args.seed)
+    input_dir = Path(args.input_dir)
+    output_dir = Path(args.output_dir)
+    count = 0
+
+    for path in sorted(input_dir.rglob(f"*{args.image_ext}")):
+        image = cv2.imread(str(path))
+        if image is None:
             continue
-
-        path = os.path.join(root, file)
-
-        img = cv2.imread(path)
-
-        if img is None:
-            continue
-
-        # =================================================
-        # 1. resize
-        # =================================================
-
-        img = cv2.resize(img, (672, 672))
-
-        h, w = img.shape[:2]
-
-        # =================================================
-        # 2. 强反光层
-        # =================================================
-
-        glare = np.zeros((h, w, 3), dtype=np.uint8)
-
-        # 更大的反光数量
-        glare_num = random.randint(2, 4)
-
-        for _ in range(glare_num):
-
-            # 起点
-            x1 = random.randint(-w // 2, w)
-            y1 = random.randint(0, h)
-
-            # 终点
-            x2 = x1 + random.randint(w // 2, int(w * 1.5))
-            y2 = y1 + random.randint(-h // 2, h // 2)
-
-            # 更粗反光
-            thickness = random.randint(80, 220)
-
-            cv2.line(
-                glare,
-                (x1, y1),
-                (x2, y2),
-                (255, 255, 255),
-                thickness
-            )
-
-        # =================================================
-        # 3. 模糊（减弱一点）
-        # =================================================
-
-        ksize = random.choice([31, 51, 71])
-
-        glare = cv2.GaussianBlur(
-            glare,
-            (ksize, ksize),
-            0
-        )
-
-        # =================================================
-        # 4. 强融合
-        # =================================================
-
-        alpha = np.random.uniform(0.30, 0.55)
-
-        enhanced = cv2.addWeighted(
-            glare,
-            alpha,
-            img,
-            1 - alpha,
-            0
-        )
-
-        # =================================================
-        # 5. 强局部过曝
-        # =================================================
-
-        over_num = random.randint(1, 3)
-
-        for _ in range(over_num):
-
-            cx = random.randint(0, w)
-            cy = random.randint(0, h)
-
-            radius = random.randint(60, 180)
-
-            overlay = enhanced.copy()
-
-            cv2.circle(
-                overlay,
-                (cx, cy),
-                radius,
-                (255, 255, 255),
-                -1
-            )
-
-            overlay = cv2.GaussianBlur(
-                overlay,
-                (51, 51),
-                0
-            )
-
-            enhanced = cv2.addWeighted(
-                overlay,
-                random.uniform(0.25, 0.45),
-                enhanced,
-                1 - random.uniform(0.25, 0.45),
-                0
-            )
-
-        # =================================================
-        # 6. 模拟镜头曝光
-        # =================================================
-
-        if random.random() < 0.5:
-
-            gamma = random.uniform(1.2, 1.8)
-
-            table = np.array([
-                ((i / 255.0) ** (1.0 / gamma)) * 255
-                for i in np.arange(0, 256)
-            ]).astype("uint8")
-
-            enhanced = cv2.LUT(enhanced, table)
-
-        # =================================================
-        # 7. save
-        # =================================================
-
-        save_path = path.replace(
-            INPUT_DIR,
-            OUTPUT_DIR
-        )
-
-        os.makedirs(
-            os.path.dirname(save_path),
-            exist_ok=True
-        )
-
-        cv2.imwrite(save_path, enhanced)
-
+        enhanced = enhance_meter_image(image, rng=rng, strength=args.strength, output_size=args.output_size)
+        save_path = output_dir / path.relative_to(input_dir)
+        save_path.parent.mkdir(parents=True, exist_ok=True)
+        cv2.imwrite(str(save_path), enhanced)
         count += 1
-
         print("saved:", save_path)
+        if args.limit and count >= args.limit:
+            break
 
-print("\n===================")
-print("enhanced:", count)
-print("===================")
+    print("\n===================")
+    print("enhanced:", count)
+    print("===================")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

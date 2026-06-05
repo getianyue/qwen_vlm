@@ -1,114 +1,67 @@
-import cv2
-import os
-import numpy as np
+from __future__ import annotations
 
-INPUT_DIR = "/home/vlm_meter_project/frames3"
-OUTPUT_DIR = "/home/vlm_meter_project/frames3_crop"
+import argparse
+from pathlib import Path
+import sys
 
-os.makedirs(OUTPUT_DIR, exist_ok=True)
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / "src"))
 
-count_total = 0
-count_saved = 0
+from vlm_meter.crop import crop_file
 
-for root, dirs, files in os.walk(INPUT_DIR):
 
-    for file in files:
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Crop meter ROI from image folders.")
+    parser.add_argument("--input-dir", default="frames3")
+    parser.add_argument("--output-dir", default="frames3_crop")
+    parser.add_argument("--debug-dir", default="")
+    parser.add_argument("--image-ext", default=".png")
+    parser.add_argument("--min-area", type=int, default=8000)
+    parser.add_argument("--pad-ratio", type=float, default=0.25)
+    parser.add_argument("--limit", type=int, default=0)
+    return parser.parse_args()
 
-        if not file.endswith(".png"):
-            continue
 
-        count_total += 1
+def main() -> int:
+    args = parse_args()
+    input_dir = Path(args.input_dir)
+    output_dir = Path(args.output_dir)
+    debug_dir = Path(args.debug_dir) if args.debug_dir else None
+    total = 0
+    saved = 0
+    fallback = 0
+    failed = 0
 
-        path = os.path.join(root, file)
-        img = cv2.imread(path)
-
-        if img is None:
-            continue
-
-        h, w = img.shape[:2]
-
-        # =================================================
-        # 1. gray + blur（稳定边缘）
-        # =================================================
-        gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
-        blur = cv2.GaussianBlur(gray, (7, 7), 1.5)
-
-        # =================================================
-        # 2. edge（稍微增强稳定性）
-        # =================================================
-        edges = cv2.Canny(blur, 40, 120)
-
-        # =================================================
-        # 3. morphology（轻一点，避免过度破坏结构）
-        # =================================================
-        kernel = np.ones((3, 3), np.uint8)
-        edges = cv2.dilate(edges, kernel, iterations=2)
-
-        # =================================================
-        # 4. contours
-        # =================================================
-        contours, _ = cv2.findContours(
-            edges,
-            cv2.RETR_EXTERNAL,
-            cv2.CHAIN_APPROX_SIMPLE
+    for path in sorted(input_dir.rglob(f"*{args.image_ext}")):
+        total += 1
+        rel_path = path.relative_to(input_dir)
+        output_path = output_dir / rel_path
+        debug_path = debug_dir / rel_path if debug_dir is not None else None
+        result = crop_file(
+            path,
+            output_path,
+            debug_path=debug_path,
+            min_area=args.min_area,
+            pad_ratio=args.pad_ratio,
         )
+        if result is None:
+            failed += 1
+        else:
+            saved += 1
+            fallback += int(result.used_fallback)
+            print("saved:", output_path, result.reason, f"score={result.score:.3f}")
 
-        if len(contours) == 0:
-            continue
+        if args.limit and total >= args.limit:
+            break
 
-        # =================================================
-        # 5. 选择“更稳”的轮廓策略（改进点）
-        # =================================================
-        contour = max(contours, key=cv2.contourArea)
-        area = cv2.contourArea(contour)
+    print("\n===================")
+    print("total    :", total)
+    print("saved    :", saved)
+    print("fallback :", fallback)
+    print("failed   :", failed)
+    print("===================")
+    return 0
 
-        # ❗避免误检噪声
-        if area < 8000:
-            continue
 
-        # =================================================
-        # 6. bounding box
-        # =================================================
-        x, y, bw, bh = cv2.boundingRect(contour)
-
-        # =================================================
-        # 7. ⭐关键改进：强制扩大 ROI（防裁表盘）
-        # =================================================
-        scale = 0.35  # 比你原来的25%更安全
-
-        pad_w = int(bw * scale)
-        pad_h = int(bh * scale)
-
-        # 👉 额外安全边界（非常重要）
-        pad_w = max(pad_w, int(w * 0.05))
-        pad_h = max(pad_h, int(h * 0.05))
-
-        x1 = max(0, x - pad_w)
-        y1 = max(0, y - pad_h)
-        x2 = min(w, x + bw + pad_w)
-        y2 = min(h, y + bh + pad_h)
-
-        # =================================================
-        # 8. fallback safety check（防空裁剪）
-        # =================================================
-        if x2 - x1 < 50 or y2 - y1 < 50:
-            continue
-
-        crop = img[y1:y2, x1:x2]
-
-        # =================================================
-        # 9. save
-        # =================================================
-        save_path = path.replace(INPUT_DIR, OUTPUT_DIR)
-
-        os.makedirs(os.path.dirname(save_path), exist_ok=True)
-
-        cv2.imwrite(save_path, crop)
-
-        count_saved += 1
-        print("saved:", save_path)
-
-print("\n===================")
-print("total :", count_total)
-print("saved :", count_saved)
-print("===================")
+if __name__ == "__main__":
+    raise SystemExit(main())

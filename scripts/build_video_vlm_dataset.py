@@ -1,101 +1,74 @@
-import os
+from __future__ import annotations
+
+import argparse
 import json
-import random
-import pandas as pd
 from pathlib import Path
+import random
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+
+import pandas as pd
+
+from vlm_meter.prompts import CANONICAL_PROMPT, format_answer
 
 
-class VideoVLMBuilder:
-    def __init__(self, frames_root, csv_path, output="train.json", sample_k=10):
-        self.frames_root = Path(frames_root)
-        self.csv_path = csv_path
-        self.output = output
-        self.sample_k = sample_k
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Build VLM dataset from video frames and CSV labels.")
+    parser.add_argument("--frames-root", "--frames_root", required=True)
+    parser.add_argument("--csv", required=True)
+    parser.add_argument("--out", default="data/train.json")
+    parser.add_argument("--k", type=int, default=10)
+    parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--relative-to", default="")
+    return parser.parse_args()
 
-    def load_labels(self):
-        df = pd.read_csv(self.csv_path)
 
-        required = {"video", "temperature", "humidity"}
-        if not required.issubset(df.columns):
-            raise ValueError(f"CSV must include {required}")
+def main() -> int:
+    args = parse_args()
+    rng = random.Random(args.seed)
+    frames_root = Path(args.frames_root)
+    relative_to = Path(args.relative_to) if args.relative_to else None
+    df = pd.read_csv(args.csv)
+    required = {"video", "temperature", "humidity"}
+    if not required.issubset(df.columns):
+        raise ValueError(f"CSV must include columns: {sorted(required)}")
 
-        return df
-
-    def get_frames(self, video_name):
-        folder = self.frames_root / video_name
-
-        if not folder.exists():
-            print(f"[WARN] missing folder {folder}")
-            return []
-
-        imgs = sorted(list(folder.glob("*.png")))
-        return imgs
-
-    def build_item(self, img_path, temp, hum):
-        return {
-            "image": str(img_path),
-            "messages": [
+    dataset = []
+    for _, row in df.iterrows():
+        folder = frames_root / str(row["video"])
+        frames = sorted(folder.glob("*.png"))
+        if not frames:
+            print(f"[WARN] missing frames: {folder}")
+            continue
+        if args.k and len(frames) > args.k:
+            frames = rng.sample(frames, args.k)
+        for frame in frames:
+            image_path = frame
+            if relative_to is not None:
+                image_path = frame.relative_to(relative_to)
+            dataset.append(
                 {
-                    "role": "user",
-                    "content": "<image>\n读取该机械温湿度计的数值"
-                },
-                {
-                    "role": "assistant",
-                    "content": f"温度：{temp}℃；湿度：{hum}%"
+                    "image": str(image_path).replace("\\", "/"),
+                    "messages": [
+                        {"role": "user", "content": f"<image>\n{CANONICAL_PROMPT}"},
+                        {
+                            "role": "assistant",
+                            "content": format_answer(int(row["temperature"]), int(row["humidity"])),
+                        },
+                    ],
                 }
-            ]
-        }
+            )
 
-    def build(self):
-        df = self.load_labels()
-
-        dataset = []
-        total_frames = 0
-
-        for _, row in df.iterrows():
-
-            video = row["video"]
-            temp = row["temperature"]
-            hum = row["humidity"]
-
-            frames = self.get_frames(video)
-
-            if len(frames) == 0:
-                continue
-
-            # ⭐ 关键：随机采样，避免冗余
-            if len(frames) > self.sample_k:
-                frames = random.sample(frames, self.sample_k)
-
-            for f in frames:
-                dataset.append(self.build_item(f, temp, hum))
-                total_frames += 1
-
-        print(f"[INFO] total samples: {len(dataset)}")
-
-        with open(self.output, "w", encoding="utf-8") as f:
-            json.dump(dataset, f, ensure_ascii=False, indent=2)
-
-        print(f"[DONE] saved to {self.output}")
+    out_path = Path(args.out)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    with out_path.open("w", encoding="utf-8", newline="\n") as f:
+        json.dump(dataset, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    print(f"[DONE] saved {len(dataset)} samples to {out_path}")
+    return 0
 
 
 if __name__ == "__main__":
-    import argparse
-
-    parser = argparse.ArgumentParser()
-
-    parser.add_argument("--frames_root", required=True)
-    parser.add_argument("--csv", required=True)
-    parser.add_argument("--out", default="train.json")
-    parser.add_argument("--k", type=int, default=10)
-
-    args = parser.parse_args()
-
-    builder = VideoVLMBuilder(
-        frames_root=args.frames_root,
-        csv_path=args.csv,
-        output=args.out,
-        sample_k=args.k
-    )
-
-    builder.build()
+    raise SystemExit(main())
