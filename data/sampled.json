@@ -1,0 +1,6502 @@
+[
+  {
+    "image": "frames2_crop/video_019/0012.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_023/0038.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：21℃；湿度：24%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_033/0090.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_034/0040.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_018/0082.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_033/0020.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_053/0007.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_062/0077.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：24%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_004/0030.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_001/0084.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：8℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_029/0017.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：50%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_063/0035.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：31℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_059/0007.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_024/0088.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_048/0021.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：34℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_004/0079.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_023/0007.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：21℃；湿度：24%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_028/0050.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：62%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_011/0093.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：7℃；湿度：44%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_036/0047.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：18℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_030/0090.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_043/0017.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：33℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_030/0081.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_061/0046.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：38℃；湿度：10%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_012/0013.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：17℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_065/0083.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：38℃；湿度：32%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_004/0006.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_037/0047.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_042/0034.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：38℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_054/0096.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：37℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_030/0094.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_001/0221.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：8℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_003/0070.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：32℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_049/0043.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_040/0010.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：36%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_022/0052.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：23℃；湿度：30%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_062/0051.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：24%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_006/0009.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：12℃；湿度：32%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_002/0024.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：23℃；湿度：24%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_048/0001.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：34℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_004/0066.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_025/0021.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_052/0028.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_062/0017.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：24%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_019/0014.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_008/0015.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：17℃；湿度：50%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_035/0022.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：6%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_058/0080.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_061/0107.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：38℃；湿度：10%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_048/0025.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：34℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_019/0084.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_060/0084.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：37℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_069/0104.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：60%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_046/0022.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：36%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_034/0062.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_017/0078.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_020/0103.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：54%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_017/0026.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_060/0041.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：37℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_015/0089.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_026/0029.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：16℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_029/0022.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：50%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_056/0106.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：26%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_012/0037.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：17℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_022/0022.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：23℃；湿度：30%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_041/0070.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_019/0093.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_031/0020.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_043/0106.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：33℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_071/0051.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：40℃；湿度：40%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_027/0094.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：48%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_044/0006.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_060/0115.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：37℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_012/0033.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：17℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_049/0099.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_040/0096.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：36%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_026/0092.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：16℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_032/0054.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_026/0044.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：16℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_037/0006.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_005/0066.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：11℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_033/0082.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_022/0077.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：23℃；湿度：30%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_028/0028.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：62%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_026/0052.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：16℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_004/0029.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_039/0006.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_009/0050.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：10℃；湿度：56%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_042/0037.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：38℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_032/0091.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_010/0074.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：10℃；湿度：46%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_006/0042.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：12℃；湿度：32%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_010/0010.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：10℃；湿度：46%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_049/0002.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_021/0060.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：58%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_058/0056.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_044/0014.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_029/0042.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：50%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_021/0091.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：58%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_060/0022.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：37℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_064/0101.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_044/0099.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_024/0075.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_036/0045.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：18℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_020/0055.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：54%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_030/0057.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_022/0042.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：23℃；湿度：30%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_002/0012.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：23℃；湿度：24%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_035/0012.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：6%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_068/0006.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：32℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_068/0027.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：32℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_034/0066.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_003/0058.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：32℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_070/0063.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：54%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_003/0020.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：32℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_053/0077.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_068/0104.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：32℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_025/0094.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_017/0039.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_012/0048.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：17℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_034/0079.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_027/0011.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：48%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_069/0100.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：60%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_021/0023.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：58%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_025/0059.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_002/0034.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：23℃；湿度：24%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_050/0033.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：10%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_058/0006.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_044/0046.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_029/0010.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：50%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_025/0052.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_063/0024.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：31℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_070/0032.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：54%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_034/0075.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_005/0027.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：11℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_028/0045.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：62%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_059/0020.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_028/0090.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：62%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_046/0054.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：36%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_033/0048.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_043/0007.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：33℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_021/0086.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：58%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_048/0046.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：34℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_004/0002.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_014/0031.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：22℃；湿度：48%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_012/0066.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：17℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_060/0086.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：37℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_042/0076.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：38℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_067/0105.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：6%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_042/0018.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：38℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_028/0055.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：62%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_022/0056.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：23℃；湿度：30%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_032/0069.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_016/0069.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_035/0027.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：6%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_050/0044.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：10%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_047/0071.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：32℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_064/0082.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_024/0047.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_046/0046.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：36%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_030/0064.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_042/0017.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：38℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_067/0100.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：6%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_057/0009.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_012/0057.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：17℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_018/0061.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_046/0052.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：36%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_058/0062.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_056/0069.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：26%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_039/0024.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_044/0041.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_059/0071.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_041/0049.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_050/0013.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：10%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_060/0001.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：37℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_050/0086.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：10%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_040/0006.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：36%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_032/0035.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_042/0022.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：38℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_053/0003.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_020/0032.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：54%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_007/0084.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：44%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_068/0030.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：32℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_006/0041.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：12℃；湿度：32%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_059/0118.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_039/0028.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_006/0068.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：12℃；湿度：32%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_036/0063.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：18℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_050/0001.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：10%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_021/0081.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：58%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_067/0093.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：6%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_059/0078.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_017/0077.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_037/0005.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_027/0049.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：48%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_015/0067.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_024/0042.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_036/0011.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：18℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_007/0094.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：44%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_026/0086.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：16℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_058/0093.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_065/0037.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：38℃；湿度：32%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_017/0053.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_008/0080.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：17℃；湿度：50%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_064/0008.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_012/0051.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：17℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_010/0052.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：10℃；湿度：46%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_005/0067.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：11℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_045/0032.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：24%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_057/0090.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_014/0062.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：22℃；湿度：48%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_058/0090.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_044/0034.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_068/0058.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：32℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_053/0103.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_055/0007.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_031/0077.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_004/0048.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_020/0025.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：54%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_020/0107.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：54%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_050/0079.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：10%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_016/0034.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_039/0099.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_066/0099.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：40℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_016/0084.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_048/0058.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：34℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_001/0021.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：8℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_049/0007.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_070/0011.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：54%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_008/0031.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：17℃；湿度：50%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_071/0034.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：40℃；湿度：40%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_019/0095.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_056/0020.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：26%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_048/0049.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：34℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_010/0044.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：10℃；湿度：46%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_026/0015.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：16℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_025/0020.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_042/0055.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：38℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_007/0026.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：44%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_042/0061.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：38℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_032/0021.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_029/0013.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：50%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_019/0054.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_065/0091.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：38℃；湿度：32%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_034/0082.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_031/0062.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_026/0072.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：16℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_025/0086.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_003/0032.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：32℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_059/0090.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_027/0061.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：48%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_047/0094.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：32℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_018/0052.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_026/0013.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：16℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_034/0050.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_045/0065.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：24%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_034/0081.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_020/0019.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：54%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_032/0043.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_050/0056.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：10%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_062/0109.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：24%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_030/0004.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_041/0040.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_023/0105.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：21℃；湿度：24%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_025/0076.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_057/0023.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_051/0063.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：2%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_057/0021.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_059/0056.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_046/0088.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：36%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_030/0069.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_034/0076.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_051/0049.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：2%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_014/0017.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：22℃；湿度：48%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_022/0029.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：23℃；湿度：30%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_021/0001.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：58%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_067/0062.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：6%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_043/0051.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：33℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_005/0055.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：11℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_020/0073.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：54%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_030/0021.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_001/0242.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：8℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_033/0015.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_029/0005.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：50%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_044/0037.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_014/0028.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：22℃；湿度：48%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_068/0053.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：32℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_070/0040.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：54%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_032/0064.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_009/0020.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：10℃；湿度：56%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_043/0098.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：33℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_001/0098.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：8℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_056/0104.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：26%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_064/0112.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_043/0036.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：33℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_018/0020.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_035/0006.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：6%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_055/0057.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_039/0039.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_060/0048.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：37℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_025/0043.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_004/0021.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_052/0062.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_026/0088.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：16℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_024/0041.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_064/0091.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_001/0199.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：8℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_002/0035.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：23℃；湿度：24%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_001/0135.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：8℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_071/0053.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：40℃；湿度：40%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_044/0062.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_051/0095.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：2%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_026/0069.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：16℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_041/0091.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_041/0092.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_058/0085.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_071/0055.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：40℃；湿度：40%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_039/0005.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_061/0007.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：38℃；湿度：10%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_028/0002.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：62%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_017/0055.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_014/0007.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：22℃；湿度：48%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_043/0091.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：33℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_031/0061.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_026/0004.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：16℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_047/0034.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：32℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_056/0085.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：26%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_057/0040.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_011/0031.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：7℃；湿度：44%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_015/0005.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_064/0043.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_047/0012.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：32℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_021/0045.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：58%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_013/0045.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：9℃；湿度：60%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_002/0107.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：23℃；湿度：24%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_039/0046.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_038/0015.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：22℃；湿度：36%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_010/0088.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：10℃；湿度：46%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_060/0097.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：37℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_007/0106.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：44%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_013/0002.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：9℃；湿度：60%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_053/0071.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_036/0052.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：18℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_011/0034.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：7℃；湿度：44%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_021/0048.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：58%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_028/0093.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：62%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_044/0052.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_067/0005.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：6%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_044/0096.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_037/0084.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_014/0074.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：22℃；湿度：48%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_047/0029.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：32℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_017/0057.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_006/0080.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：12℃；湿度：32%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_042/0027.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：38℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_009/0055.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：10℃；湿度：56%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_017/0003.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_019/0058.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_071/0093.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：40℃；湿度：40%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_030/0003.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_036/0018.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：18℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_002/0103.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：23℃；湿度：24%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_009/0012.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：10℃；湿度：56%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_049/0067.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_055/0092.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_032/0036.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_063/0046.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：31℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_016/0014.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_043/0001.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：33℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_033/0067.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_020/0001.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：54%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_041/0071.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_061/0031.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：38℃；湿度：10%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_003/0075.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：32℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_070/0052.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：54%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_068/0087.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：32℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_029/0033.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：50%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_064/0045.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_016/0063.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_042/0088.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：38℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_048/0045.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：34℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_060/0015.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：37℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_003/0029.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：32℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_045/0009.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：24%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_027/0033.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：48%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_070/0085.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：54%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_031/0023.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_055/0016.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_004/0074.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_037/0058.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_037/0032.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_034/0030.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_028/0074.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：62%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_040/0078.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：36%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_055/0017.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_029/0053.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：50%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_021/0074.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：58%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_066/0079.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：40℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_008/0097.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：17℃；湿度：50%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_057/0056.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_041/0076.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_042/0041.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：38℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_029/0052.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：50%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_070/0056.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：54%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_025/0084.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_020/0045.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：54%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_034/0033.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_021/0068.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：58%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_043/0043.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：33℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_016/0021.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_002/0075.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：23℃；湿度：24%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_033/0010.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_031/0068.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_018/0069.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_014/0047.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：22℃；湿度：48%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_071/0040.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：40℃；湿度：40%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_068/0081.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：32℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_033/0061.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_019/0061.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_070/0041.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：54%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_048/0067.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：34℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_007/0039.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：44%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_070/0087.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：54%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_007/0013.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：44%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_058/0086.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_065/0108.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：38℃；湿度：32%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_007/0079.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：44%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_069/0001.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：60%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_059/0060.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_039/0098.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_063/0101.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：31℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_011/0107.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：7℃；湿度：44%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_053/0018.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_028/0072.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：62%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_054/0026.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：37℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_048/0061.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：34℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_066/0088.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：40℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_010/0038.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：10℃；湿度：46%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_027/0035.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：48%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_070/0076.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：54%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_012/0045.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：17℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_005/0061.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：11℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_016/0094.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_010/0092.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：10℃；湿度：46%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_043/0046.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：33℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_034/0054.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_051/0054.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：2%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_041/0074.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_018/0060.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_052/0048.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_032/0040.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_042/0065.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：38℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_019/0009.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_010/0080.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：10℃；湿度：46%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_070/0010.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：54%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_060/0067.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：37℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_009/0034.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：10℃；湿度：56%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_053/0068.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_058/0010.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_037/0033.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_028/0011.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：62%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_015/0006.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_040/0005.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：36%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_049/0044.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_012/0084.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：17℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_057/0030.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_006/0053.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：12℃；湿度：32%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_010/0031.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：10℃；湿度：46%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_036/0049.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：18℃；湿度：18%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_007/0096.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：14℃；湿度：44%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_015/0041.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_051/0094.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：2%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_028/0076.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：24℃；湿度：62%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_008/0077.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：17℃；湿度：50%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_052/0090.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：14%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_030/0024.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_035/0047.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：6%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_042/0026.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：38℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_012/0053.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：17℃；湿度：34%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_049/0063.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：16%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_056/0025.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：26%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_017/0081.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：25℃；湿度：28%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_019/0066.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_002/0045.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：23℃；湿度：24%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_055/0055.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：12%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_006/0046.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：12℃；湿度：32%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_014/0082.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：22℃；湿度：48%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_005/0095.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：11℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_020/0094.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：29℃；湿度：54%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_024/0008.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_015/0092.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：22%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_019/0047.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：15℃；湿度：42%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_062/0056.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：36℃；湿度：24%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_050/0089.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：28℃；湿度：10%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_039/0062.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_069/0077.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：35℃；湿度：60%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_039/0012.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：26℃；湿度：20%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_008/0007.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：17℃；湿度：50%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_059/0113.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：30℃；湿度：8%"
+      }
+    ]
+  },
+  {
+    "image": "frames2_crop/video_014/0084.png",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\n读取该机械温湿度计的数值"
+      },
+      {
+        "role": "assistant",
+        "content": "温度：22℃；湿度：48%"
+      }
+    ]
+  }
+]

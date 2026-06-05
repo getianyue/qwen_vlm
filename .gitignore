@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Runtime outputs
+outputs/
+vis_results*/
+debug_roi/
+dataset_record/
+runs/
+logs/
+wandb/
+
+# Local raw media / generated frame folders
+frames*/
+*_crop/
+*_enhanced/
+videos/
+
+# Large model artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+
+# Local environment files
+.env
+.env.*
+!.env.example
